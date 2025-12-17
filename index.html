@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Feliz Natal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="intro-screen" class="screen active">
+        <div class="glass-card main-card">
+            <h1>Tenho uma surpresa para você...</h1>
+            <p>Preparei algo especial para celebrar nosso momento.</p>
+            
+            <div id="countdown" class="countdown-container">
+                <div class="time-unit"><span id="days">00</span><span class="label">Dias</span></div>
+                <div class="time-unit"><span id="hours">00</span><span class="label">Horas</span></div>
+                <div class="time-unit"><span id="minutes">00</span><span class="label">Min</span></div>
+                <div class="time-unit"><span id="seconds">00</span><span class="label">Seg</span></div>
+            </div>
+
+            <button id="open-btn" class="cta-button pulse-animation">
+                Abrir Cartão ✨
+            </button>
+        </div>
+    </section>
+
+    <section id="gallery-screen" class="screen hidden">
+        <div class="content-wrapper">
+            
+            <div class="carousel-container">
+                <button class="nav-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+                
+                <div class="carousel-wrapper">
+                    <img src="assets/natal2025.png" class="slide active" alt="Foto 1" onclick="openModal(this)">
+                    <img src="assets/cavaloNatal2025.png" class="slide" alt="Foto 2" onclick="openModal(this)">
+                    <img src="assets/dogsNatal2025.png" class="slide" alt="Foto 3" onclick="openModal(this)">
+                    <img src="assets/natalVet2025.png" class="slide" alt="Foto 4" onclick="openModal(this)">
+                </div>
+
+                <button class="nav-btn next" onclick="moveSlide(1)">&#10095;</button>
+            </div>
+            
+            <p class="hint">Deslize para o lado ou toque para ampliar 🔍</p>
+
+            <div class="polaroid-card">
+                <div class="tape"></div>
+                <div class="polaroid-text">
+                    <h2>Você torna tudo mais especial</h2>
+                    <p>
+                        Obrigado por sua companhia, sua risada e por iluminar meus dias de uma forma única.
+                        Admiro muito a pessoa incrível que você é.
+                    </p>
+                    <p class="signature">Com carinho ❤️</p>
+                </div>
+            </div>
+
+            <button onclick="location.reload()" class="replay-btn">Ver de novo ↺</button>
+        </div>
+    </section>
+
+    <div id="image-modal" class="modal" onclick="closeModal()">
+        <span class="close-btn">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
